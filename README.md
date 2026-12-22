@@ -61,3 +61,4 @@ Fix:     reads  → $in + Map / $lookup / populate / move out / cache
 Check:   index on the batched field, chunk big lists
 Skip:    when N is always tiny
 ```
+# Learning
