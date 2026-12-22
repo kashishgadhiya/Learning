@@ -1,0 +1,17 @@
+{
+  "name": "n-plus-one-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Learn the N+1 query problem with Express + Mongoose",
+  "main": "index.js",
+  "scripts": {
+    "db:up": "docker start n-plus-one-mongo 2>/dev/null || docker run -d --name n-plus-one-mongo -p 27018:27017 -v n-plus-one-mongo-data:/data/db mongo:6",
+    "db:down": "docker stop n-plus-one-mongo",
+    "seed": "node seed.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^5.13.17"
+  }
+}
